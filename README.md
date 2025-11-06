@@ -1,0 +1,1 @@
+Labs from Parallel Programming Basics course I took at NSU in 2024 on the 2nd course of bachelor.
